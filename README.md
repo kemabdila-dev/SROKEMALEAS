@@ -32,6 +32,7 @@ eas_5022241022/
 
 Catatan: Berkas maps/ (map.pgm, map.yaml, map.png, mapping.bag, mission.bag) dan arsip lengkap eas_5022241022.zip juga tersedia pada tautan Google Drive di atas.
 
+```
 # Prasyarat & Spesifikasi Lingkungan 
 Sistem Operasi: Ubuntu 20.04 LTS
 ROS: ROS 1 Noetic Ninjemys
@@ -42,7 +43,7 @@ Python 3 dengan pustaka numpy, matplotlib, Pillow, dan PyYAML
 Cara Instalasi
 Clone repositori ini ke dalam folder src pada workspace Catkin kamu:
 cd ~/catkin_ws/src
-git clone [https://github.com/kemabdila-dev/SROKEMALEAS.git](https://github.com/kemabdila-dev/SROKEMALEAS.git) eas_5022241022
+git clone https://github.com/kemabdila-dev/SROKEMALEAS.git eas_5022241022
 Pastikan seluruh skrip Python memiliki izin eksekusi:
 chmod +x ~/catkin_ws/src/eas_5022241022/scripts/*.py
 (Opsional) Jika folder maps/ belum ada di lokal, unduh map.pgm, map.yaml, mapping.bag, dan mission.bag dari tautan Google Drive lalu letakkan di ~/catkin_ws/src/eas_5022241022/maps/.
@@ -55,11 +56,14 @@ source devel/setup.bash
 1. Pemetaan dengan SLAM (gmapping)
 export TURTLEBOT3_MODEL=burger
 roslaunch turtlebot3_gazebo turtlebot3_house.launch
-# Di terminal baru:
+
+## Di terminal baru:
 roslaunch turtlebot3_slam turtlebot3_slam.launch slam_methods:=gmapping
-# Di terminal baru:
+
+## Di terminal baru:
 rosrun turtlebot3_teleop turtlebot3_teleop_key
-# Menyimpan peta:
+
+## Menyimpan peta:
 rosrun map_server map_saver -f ~/catkin_ws/src/eas_5022241022/maps/map
 2. Misi Navigasi & Patroli Otonom
 Jalankan simulasi Gazebo (turtlebot3_house):
