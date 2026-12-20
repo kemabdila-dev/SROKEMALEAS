@@ -1,0 +1,17 @@
+<launch>
+  <arg name="model" default="$(env TURTLEBOT3_MODEL)" />
+  <arg name="map_file" default="$(find eas_5022241022)/maps/map.yaml" />
+
+  <include file="$(find turtlebot3_navigation)/launch/turtlebot3_navigation.launch">
+    <arg name="model" value="$(arg model)" />
+    <arg name="map_file" value="$(arg map_file)" />
+    <arg name="open_rviz" value="false" />
+  </include>
+
+  <node pkg="eas_5022241022" type="safety_monitor.py" name="safety_monitor" output="screen" />
+  <node pkg="eas_5022241022" type="metrics_logger.py" name="metrics_logger" output="screen" />
+  <node pkg="eas_5022241022" type="mission_manager.py" name="mission_manager" output="screen">
+    <rosparam file="$(find eas_5022241022)/config/patrol_points.yaml" command="load" />
+    <param name="auto_start" value="false" />
+  </node>
+</launch>

@@ -1,0 +1,6 @@
+patrol_points:
+  - {name: "ruang_1", x: -2.0, y: 1.0, yaw: 0.0}
+  - {name: "ruang_2", x: 1.5, y: 2.0, yaw: 1.57}
+  - {name: "ruang_3", x: 3.0, y: -1.0, yaw: 3.14}
+  - {name: "ruang_4", x: -1.0, y: -2.0, yaw: -1.57}
+  - {name: "home",    x: -3.0, y: 1.0, yaw: 0.0}
