@@ -6,7 +6,7 @@ Repositori ini berisi *source code*, konfigurasi, dan dokumentasi untuk **Evalua
 * **NRP:** 5022241022
 * **Dosen Pengampu:** Ardiar Diandra Putra Suharsono S.T., M.T.
 * **Video Demo YouTube (maks. 5 menit):** https://youtu.be/6zGhSB8j7XU
-* **Berkas Rosbag & Peta (Google Drive):** https://drive.google.com/drive/folders/1dqVU2K-ehwkNtpXw5Eil4mnvu7qHAIE?usp=sharing
+* **Berkas Rosbag & Peta (Google Drive):** https://drive.google.com/drive/folders/1dqV_U2K-ehwkNtpXw5EiI4mnvu7qHAlE?usp=drive_link
 
 ---
 
